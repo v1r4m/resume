@@ -4,67 +4,164 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>viram</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap" rel="stylesheet">
 <style>
+  :root {
+    --bg: #ffffff;
+    --fg: #222222;
+    --muted: #a8a8a8;
+    --accent: #555555;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { color-scheme: light dark; }
+
   body {
-    max-width: 38em;
-    margin: 2.5em auto;
-    padding: 0 1em;
-    line-height: 1.65;
-    font-family: monospace;
+    font-family: "Gowun Dodum", sans-serif;
+    background: var(--bg);
+    color: var(--fg);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  main {
+    max-width: 460px;
+    margin: 0 auto;
+    padding: 3.5rem 1.6rem;
+  }
+
+  header { margin-bottom: 2.2rem; }
+
+  h1 {
+    font-size: 1.7rem;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+  }
+
+  h1 .dot { color: var(--accent); }
+
+  .sub {
+    font-size: 0.78rem;
+    color: var(--muted);
+    margin-top: 0.2rem;
+  }
+
+  .links {
+    font-size: 0.78rem;
+    margin-top: 0.7rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 0.6rem;
+  }
+
+  .links a { color: var(--fg); text-decoration: none; }
+  .links a:hover { color: var(--accent); }
+  .links .sep { color: var(--muted); }
+
+  /* label : content rows */
+  section { display: flex; gap: 0.9rem; margin-bottom: 1.4rem; }
+
+  section .label {
+    flex: 0 0 3.2rem;
+    font-size: 0.72rem;
+    color: var(--accent);
+    padding-top: 0.18rem;
+    text-align: right;
+  }
+
+  section .body { flex: 1; font-size: 0.82rem; }
+
+  section .body p + p { margin-top: 0.25rem; }
+
+  section .body .when { color: var(--muted); }
+
+  section .body a { color: var(--fg); text-decoration: none; border-bottom: 1px dotted var(--muted); }
+  section .body a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+  .map a {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    border: 0;
+    padding: 0.05rem 0;
+  }
+  .map a .url { color: var(--muted); font-size: 0.76rem; }
+  .map a:hover .url { color: var(--accent); }
+
+  footer {
+    margin-top: 2.5rem;
+    font-size: 0.68rem;
+    color: var(--muted);
+    text-align: center;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161616;
+      --fg: #e6e6e6;
+      --muted: #6f6f6f;
+      --accent: #a0a0a0;
+    }
   }
 </style>
 </head>
 <body>
- 
-<h1>viram</h1>
-<p>고은진 · Eunjin Ko</p>
- 
-<p>
-  <a href="mailto:choyoung7789@gmail.com">choyoung7789@gmail.com</a> ·
-  <a href="https://github.com/v1r4m">github</a> ·
-  <a href="https://rubiyalab.team">rubiyalab</a>
-</p>
- 
-<hr>
- 
-<h2>[+] career</h2>
- 
-<ul>
-  <li>2022–now · Be Sw Developer @ <a href="https://fnf.co.kr">F&amp;F</a></li>
-  <li>2017–2022 · Chung-Ang University, Computer Science Engineering</li>
-</ul>
- 
-<h2>[+] skill</h2>
- 
-<ul>
-  <li>Modern PHP, JVM-based, Python</li>
-  <li>Fashion, Distribution, Logistics, Stock, Fashion Logistics, F&B, Off-line Sales, E-commerce</li>
-</ul>
- 
-<h2>[+] sitemap</h2>
- 
-<ul>
-  <li><a href="https://music.viram.dev">music.viram.dev</a></li>
-  <li><a href="https://diary.viram.dev">diary.viram.dev</a></li>
-  <li><a href="https://ootd.viram.dev/@viram">ootd.viram.dev</a></li>
-  <li><a href="https://eta.viram.dev">eta.viram.dev</a></li>
-  <li><a href="https://calendar.viram.dev">calendar.viram.dev</a></li>
-  <li><a href="https://ctf-ontology.viram.dev">ctf-ontology.viram.dev</a></li>
-  <li><a href="https://where-to-go-wb4w.onrender.com">where-to-go</a></li>
-  <li><a href="https://kor-guesser.onrender.com">kor-guesser</a></li>
-</ul>
- 
-<h2>[+] ctf</h2>
- 
-<ul>
-  <li>4 fun</li>
-  <li>2025.4–now · <a href="https://rubiyalab.team">RubiyaLab</a></li>
-  <li>2026.5–now · <a href="https://ctftime.org/team/436124">最強海巨: Ultimate Sea Giant</a></li>
-</ul>
- 
-<hr>
- 
-<p>// last updated 2026-06-22</p>
- 
+<main>
+
+  <header>
+    <h1>viram<span class="dot">.</span></h1>
+    <div class="sub">고은진 · Eunjin Ko</div>
+    <div class="links">
+      <a href="mailto:choyoung7789@gmail.com">mail</a><span class="sep">·</span>
+      <a href="https://github.com/v1r4m">github</a><span class="sep">·</span>
+      <a href="https://rubiyalab.team">rubiyalab</a>
+    </div>
+  </header>
+
+  <section>
+    <div class="label">career</div>
+    <div class="body">
+      <p><span class="when">2022–now</span> Be Sw Developer @ <a href="https://fnf.co.kr">F&amp;F</a></p>
+      <p><span class="when">2017–2022</span> Chung-Ang Univ., CS</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="label">skill</div>
+    <div class="body">
+      <p>Modern PHP, JVM-based, Python</p>
+      <p>Fashion, Distribution, Logistics, Stock, F&amp;B, Off-line Sales, E-commerce</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="label">sitemap</div>
+    <div class="body map">
+      <a href="https://music.viram.dev"><span>music</span><span class="url">music.viram.dev</span></a>
+      <a href="https://diary.viram.dev"><span>diary</span><span class="url">diary.viram.dev</span></a>
+      <a href="https://ootd.viram.dev/@viram"><span>ootd</span><span class="url">ootd.viram.dev</span></a>
+      <a href="https://eta.viram.dev"><span>eta</span><span class="url">eta.viram.dev</span></a>
+      <a href="https://calendar.viram.dev"><span>calendar</span><span class="url">calendar.viram.dev</span></a>
+      <a href="https://ctf-ontology.viram.dev"><span>ctf-ontology</span><span class="url">ctf-ontology.viram.dev</span></a>
+      <a href="https://where-to-go-wb4w.onrender.com"><span>where-to-go</span><span class="url">where-to-go-wb4w.onrender.com</span></a>
+      <a href="https://kor-guesser.onrender.com"><span>kor-guesser</span><span class="url">kor-guesser.onrender.com</span></a>
+    </div>
+  </section>
+
+  <section>
+    <div class="label">ctf</div>
+    <div class="body">
+      <p>4 fun</p>
+      <p><span class="when">2026.5–now</span> <a href="https://ctftime.org/team/436124">最強海巨 · Ultimate Sea Giant</a></p>
+      <p><span class="when">2025.4–now</span> <a href="https://rubiyalab.team">RubiyaLab</a></p>
+    </div>
+  </section>
+
+  <footer>last updated 2026-06-22</footer>
+
+</main>
 </body>
 </html>
